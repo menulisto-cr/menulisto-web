@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Volcán · Café de altura y pan recién horneado</title>
+<meta name="description" content="Tostamos café de fincas pequeñas de Tarrazú y horneamos todo cada mañana. Un lugar tranquilo para trabajar, leer o conversar.">
+<meta property="og:title" content="Café Volcán">
+<meta property="og:description" content="Café de altura y pan recién horneado">
+<meta name="theme-color" content="#2B211C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Café Volcán", "address": "Barrio Escalante, San José", "telephone": "+506 0000 0000", "servesCuisine": "Café y repostería", "priceRange": "₡₡"}</script>
+<style>
+:root{--bg:#FBF8F4;--fg:#211A16;--hb:#2B211C;--hf:#F6EDE3;--ac:#C8794A;--af:#FFFFFF;
+--mut:color-mix(in srgb,var(--fg) 64%,var(--bg));--line:color-mix(in srgb,var(--fg) 12%,var(--bg));--card:color-mix(in srgb,var(--fg) 3.5%,var(--bg));
+--fh:'Playfair Display', Georgia, serif;--fb:'Inter', system-ui, sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.08;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:#0d0d0d;color:#fff;font:500 12px/1 var(--fb);padding:0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.demo .back{display:inline-flex;align-items:center;height:32px;padding:0 14px;border-radius:99px;background:#fff;color:#111;font:700 13px var(--fb);text-decoration:none;white-space:nowrap;flex:none}
+.demo .dl{opacity:.75;text-align:right;line-height:1.3}
+@media(max-width:480px){.demo .dl{font-size:11px}}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--hb) 92%,transparent);backdrop-filter:blur(10px);color:var(--hf)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-size:19px;font-weight:700;text-decoration:none}
+.mono{width:36px;height:36px;border-radius:50%;background:var(--ac);color:var(--af);display:grid;place-items:center;font-size:14px;font-weight:800;flex:none}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{background:transparent;color:inherit;border:1.5px solid color-mix(in srgb,var(--hf) 35%,transparent);border-radius:99px;height:38px;padding:0 14px;font:600 13px var(--fb);cursor:pointer}
+.mini{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:99px;background:var(--ac);color:var(--af);font:700 13px var(--fb);text-decoration:none}
+.hero{position:relative;background:var(--hb);color:var(--hf);overflow:hidden;padding:72px 0 88px}
+.hero svg.pat{position:absolute;inset:0;width:100%;height:100%;opacity:.09;color:var(--hf)}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:6px 14px;border-radius:99px;background:color-mix(in srgb,var(--hf) 12%,transparent)}
+.hero h1{font-size:clamp(44px,9vw,88px);margin:18px 0 14px;max-width:12ch}
+.tag-line{font-size:clamp(18px,2.4vw,22px);opacity:.88;max-width:34ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:54px;padding:0 26px;border-radius:14px;font:700 16px var(--fb);text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--ac);color:var(--af);box-shadow:0 10px 24px -10px var(--ac)}
+.btn.ghost{border:1.5px solid color-mix(in srgb,var(--hf) 40%,transparent)}
+.info{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:34px;font-size:15px;opacity:.9}
+.info>span{display:inline-flex;gap:8px;align-items:center}
+.hl{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.hl li{background:var(--bg);padding:22px 20px;text-align:center;font-weight:600;font-family:var(--fh);font-size:17px}
+.chips{position:sticky;top:64px;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+section{padding:64px 0}
+.h2{font-size:clamp(32px,5vw,48px);margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:24px}
+.sec{margin-top:36px}
+.sec h3{font-size:24px;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.sec h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.card.fav{border-color:color-mix(in srgb,var(--ac) 55%,var(--line))}
+.ribbon{position:absolute;top:-11px;left:18px;background:var(--ac);color:var(--af);font:700 11px var(--fb);padding:4px 10px;border-radius:99px}
+.row{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.row h4{font-size:19px}
+.price{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.card p{color:var(--mut);font-size:15px;margin-top:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--ac) 14%,var(--bg));color:color-mix(in srgb,var(--ac) 65%,var(--fg))}
+.story{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}
+.story p{font-size:clamp(19px,2.3vw,24px);line-height:1.5;font-family:var(--fh)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.addr{display:flex;gap:8px;align-items:flex-start;margin:20px 0;color:var(--mut)}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.btn.line{border:1.5px solid var(--line);height:48px}
+.cta{background:var(--hb);color:var(--hf);text-align:center;border-radius:28px;padding:56px 24px;margin:0 20px}
+.cta h2{font-size:clamp(34px,6vw,56px)}
+.cta p{opacity:.85;margin-top:10px}
+.cta .btns{justify-content:center}
+footer{padding:40px 0 110px;text-align:center;color:var(--mut);font-size:14px}
+footer nav{display:flex;gap:18px;justify-content:center;margin-bottom:10px;font-weight:600;color:var(--fg)}
+.hero.photo{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.3) 35%,rgba(0,0,0,.86) 100%),var(--hero) center/cover no-repeat;color:#fff;min-height:min(86vh,720px);display:flex;align-items:flex-end;padding:120px 0 56px}
+.hero.photo svg.pat{display:none}
+.hero.photo .wrap{width:100%}
+.hero.photo h1{text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero.photo .eyebrow{background:rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.hero.photo .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff;backdrop-filter:blur(6px)}
+.favs{padding:56px 0 8px}
+.frail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fcard{margin:0;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:4/5;background:var(--card)}
+.fcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.fcard:hover img{transform:scale(1.05)}
+.fcard figcaption{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.75));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.fcard b{font-family:var(--fh);font-size:17px;line-height:1.2}
+.fcard span{font-weight:700;white-space:nowrap;background:var(--ac);color:var(--af);padding:3px 10px;border-radius:99px;font-size:14px}
+.card.has-img{display:grid;grid-template-columns:minmax(0,1fr) 96px;column-gap:16px}
+.card.has-img .thumb{grid-column:2;grid-row:1/span 3;width:96px;height:96px;object-fit:cover;border-radius:14px}
+.card.has-img>*:not(.thumb):not(.ribbon){grid-column:1}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:0 6px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:10px}
+@media(max-width:760px){.frail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 8px}.fcard{flex:0 0 72%;scroll-snap-align:start}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.hero.photo{min-height:640px}}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:inline-flex;align-items:center;gap:8px;height:56px;padding:0 22px;border-radius:99px;background:#25D366;color:#fff;font:700 15px var(--fb);text-decoration:none;box-shadow:0 12px 28px -8px rgba(0,0,0,.4)}
+@media(max-width:760px){.grid,.story .wrap,.visit{grid-template-columns:minmax(0,1fr)}.hl li{padding:14px 6px;font-size:13px;line-height:1.3}.mini span{display:none}.hero{padding:52px 0 64px}}
+</style>
+</head>
+<body>
+<div class="demo"><a class="back" href="../../index.html">← <span data-es="Volver a MenúListo" data-en="Back to MenúListo">Volver a MenúListo</span></a><span class="dl"><span data-es="Ejemplo ficticio" data-en="Fictional demo">Ejemplo ficticio</span></span></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#"><span class="mono">CV</span>Café Volcán</a>
+<div class="tools"><button class="lang" id="lang" aria-label="Change language">EN</button><a class="mini wa" href="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-es="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-en="https://wa.me/50600000000?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-es="Pedir" data-en="Order">Pedir</span></a></div>
+</div></header>
+<section class="hero photo" style="--hero:url('img/hero.jpg')">
+<svg class="pat" aria-hidden="true"><defs><pattern id="pt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="currentColor"/></pattern></defs><rect width="100%" height="100%" fill="url(#pt)"/></svg>
+<div class="wrap">
+<span class="eyebrow">Café y repostería · Barrio Escalante</span>
+<h1>Café Volcán</h1>
+<p class="tag-line"><span data-es="Café de altura y pan recién horneado" data-en="Highland coffee and fresh-baked bread">Café de altura y pan recién horneado</span></p>
+<div class="btns"><a class="btn pri wa" href="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-es="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-en="https://wa.me/50600000000?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-es="Pedir por WhatsApp" data-en="Order on WhatsApp">Pedir por WhatsApp</span></a><a class="btn ghost" href="#menu"><span data-es="Ver menú" data-en="See menu">Ver menú</span></a></div>
+<div class="info"><span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><span data-es="Lunes a sábado" data-en="Monday to Saturday">Lunes a sábado</span>: 7:00 am – 7:00 pm</span></span><span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Barrio Escalante, San José</span></div>
+</div>
+</section>
+<ul class="hl"><li><span data-es="Café de Tarrazú" data-en="Tarrazú coffee">Café de Tarrazú</span></li><li><span data-es="Horneado cada mañana" data-en="Baked every morning">Horneado cada mañana</span></li><li><span data-es="Wifi y buen ambiente" data-en="Wifi and good vibes">Wifi y buen ambiente</span></li></ul>
+<section class="favs"><div class="wrap"><h2 class="h2"><span data-es="Los más pedidos" data-en="Most loved">Los más pedidos</span></h2><div class="frail"><figure class="fcard"><img src="img/g1.jpg" alt="Latte de la casa" loading="lazy"><figcaption><b>Latte de la casa</b><span>₡2.400</span></figcaption></figure><figure class="fcard"><img src="img/g4.jpg" alt="Capuchino" loading="lazy"><figcaption><b>Capuchino</b><span>₡2.300</span></figcaption></figure><figure class="fcard"><img src="img/g3.jpg" alt="Croissant de mantequilla" loading="lazy"><figcaption><b>Croissant de mantequilla</b><span>₡1.800</span></figcaption></figure><figure class="fcard"><img src="img/g2.jpg" alt="Queque de chocolate" loading="lazy"><figcaption><b>Queque de chocolate</b><span>₡2.400</span></figcaption></figure></div></div></section>
+<nav class="chips" aria-label="Menu"><div class="wrap"><a href="#coffee"><span data-es="Café" data-en="Coffee">Café</span></a><a href="#bakery"><span data-es="Horno" data-en="Bakery">Horno</span></a><a href="#brunch"><span data-es="Brunch" data-en="Brunch">Brunch</span></a></div></nav>
+<section id="menu"><div class="wrap">
+<h2 class="h2"><span data-es="Nuestro menú" data-en="Our menu">Nuestro menú</span></h2>
+<p class="sub"><span data-es="Precios en colones, impuestos incluidos." data-en="Prices in colones, taxes included.">Precios en colones, impuestos incluidos.</span></p>
+<div class="sec" id="coffee"><h3><span data-es="Café" data-en="Coffee">Café</span></h3><div class="grid"><article class="card has-img"><img class="thumb" src="img/g1.jpg" alt="Latte de la casa" loading="lazy"><div class="row"><h4>Latte de la casa</h4><span class="price">₡2.400</span></div></article><article class="card fav has-img"><img class="thumb" src="img/g4.jpg" alt="Capuchino" loading="lazy"><span class="ribbon"><span data-es="Favorito de la casa" data-en="House favorite">Favorito de la casa</span></span><div class="row"><h4>Capuchino</h4><span class="price">₡2.300</span></div></article><article class="card"><div class="row"><h4>Chorreado de la casa</h4><span class="price">₡2.000</span></div><p><span data-es="Método tradicional con grano de Tarrazú" data-en="Traditional pour-over with Tarrazú beans">Método tradicional con grano de Tarrazú</span></p></article><article class="card"><div class="row"><h4>Cold brew</h4><span class="price">₡2.600</span></div><div class="tags"><span class="tag"><span data-es="Vegano" data-en="Vegan">Vegano</span></span></div></article></div></div><div class="sec" id="bakery"><h3><span data-es="Horno" data-en="Bakery">Horno</span></h3><div class="grid"><article class="card has-img"><img class="thumb" src="img/g3.jpg" alt="Croissant de mantequilla" loading="lazy"><div class="row"><h4>Croissant de mantequilla</h4><span class="price">₡1.800</span></div><div class="tags"><span class="tag"><span data-es="Vegetariano" data-en="Vegetarian">Vegetariano</span></span></div></article><article class="card"><div class="row"><h4>Empanada de chiverre</h4><span class="price">₡1.500</span></div><p><span data-es="Receta tradicional" data-en="Traditional squash-jam pastry">Receta tradicional</span></p><div class="tags"><span class="tag"><span data-es="Vegetariano" data-en="Vegetarian">Vegetariano</span></span></div></article><article class="card fav has-img"><img class="thumb" src="img/g2.jpg" alt="Queque de chocolate" loading="lazy"><span class="ribbon"><span data-es="Favorito de la casa" data-en="House favorite">Favorito de la casa</span></span><div class="row"><h4>Queque de chocolate</h4><span class="price">₡2.400</span></div><div class="tags"><span class="tag"><span data-es="Vegetariano" data-en="Vegetarian">Vegetariano</span></span></div></article></div></div><div class="sec" id="brunch"><h3><span data-es="Brunch" data-en="Brunch">Brunch</span></h3><div class="grid"><article class="card"><div class="row"><h4>Tostada de aguacate</h4><span class="price">₡4.800</span></div><p><span data-es="Pan de masa madre, aguacate y huevo pochado" data-en="Sourdough, avocado and poached egg">Pan de masa madre, aguacate y huevo pochado</span></p><div class="tags"><span class="tag"><span data-es="Vegetariano" data-en="Vegetarian">Vegetariano</span></span></div></article><article class="card"><div class="row"><h4>Bowl de frutas</h4><span class="price">₡3.900</span></div><p><span data-es="Frutas de temporada, granola y miel" data-en="Seasonal fruit, granola and honey">Frutas de temporada, granola y miel</span></p><div class="tags"><span class="tag"><span data-es="Vegetariano" data-en="Vegetarian">Vegetariano</span></span><span class="tag"><span data-es="Sin gluten" data-en="Gluten free">Sin gluten</span></span></div></article></div></div>
+</div></section>
+<section class="story"><div class="wrap">
+<h2 class="h2"><span data-es="Nuestra historia" data-en="Our story">Nuestra historia</span></h2>
+<p><span data-es="Tostamos café de fincas pequeñas de Tarrazú y horneamos todo cada mañana. Un lugar tranquilo para trabajar, leer o conversar." data-en="We roast coffee from small Tarrazú farms and bake everything each morning. A calm place to work, read or catch up.">Tostamos café de fincas pequeñas de Tarrazú y horneamos todo cada mañana. Un lugar tranquilo para trabajar, leer o conversar.</span></p>
+</div></section>
+<div class="gal"><img src="img/g1.jpg" alt="" loading="lazy"><img src="img/g2.jpg" alt="" loading="lazy"><img src="img/g3.jpg" alt="" loading="lazy"><img src="img/g4.jpg" alt="" loading="lazy"></div>
+<section id="visit"><div class="wrap">
+<h2 class="h2"><span data-es="Visítenos" data-en="Visit us">Visítenos</span></h2>
+<p class="sub"><span data-es="Le esperamos." data-en="We look forward to seeing you.">Le esperamos.</span></p>
+<div class="visit">
+<div>
+<table><tr><td><span data-es="Lunes a sábado" data-en="Monday to Saturday">Lunes a sábado</span></td><td>7:00 am – 7:00 pm</td></tr><tr><td><span data-es="Domingo" data-en="Sunday">Domingo</span></td><td>8:00 am – 3:00 pm</td></tr></table>
+<p class="addr"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Barrio Escalante, San José</span></p>
+<div class="btns" style="margin-top:0">
+<a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Barrio%20Escalante%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica" target="_blank" rel="noopener"><span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span></a>
+<a class="btn line" href="tel:+506 0000 0000"><span data-es="Llamar" data-en="Call">Llamar</span></a>
+</div>
+</div>
+<div class="map"><iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Barrio%20Escalante%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica&amp;output=embed"></iframe></div>
+</div>
+</div></section>
+<div class="cta"><h2><span data-es="¿Antojo?" data-en="Hungry?">¿Antojo?</span></h2><p><span data-es="Escríbanos y le tenemos todo listo." data-en="Message us and we&#x27;ll have it ready.">Escríbanos y le tenemos todo listo.</span></p><div class="btns"><a class="btn pri wa" href="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-es="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-en="https://wa.me/50600000000?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-es="Pedir por WhatsApp" data-en="Order on WhatsApp">Pedir por WhatsApp</span></a></div></div>
+<footer><nav><a class=" wa" href="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-es="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-en="https://wa.me/50600000000?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener">WhatsApp</a></nav><p>© Café Volcán · Hecho por MenúListo</p></footer>
+<a class="fab wa" href="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-es="https://wa.me/50600000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" data-wa-en="https://wa.me/50600000000?text=Hi%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-es="Pedir" data-en="Order">Pedir</span></a>
+<script>
+{
+let lang=(navigator.language||'es').slice(0,2)==='en'?'en':'es';
+const set=l=>{lang=l;document.documentElement.lang=l;
+document.querySelectorAll('[data-es]').forEach(n=>{n.textContent=n.getAttribute('data-'+l);});
+document.querySelectorAll('.wa').forEach(a=>{a.href=a.getAttribute('data-wa-'+l);});
+document.getElementById('lang').textContent=l==='es'?'EN':'ES';};
+document.getElementById('lang').addEventListener('click',()=>set(lang==='es'?'en':'es'));
+const q=new URLSearchParams(location.search).get('lang');
+set(q==='en'||q==='es'?q:lang);
+}
+</script>
+</body>
+</html>
