@@ -878,5 +878,18 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
 })();
 </script>
 
+<!-- Contador de visitas (GoatCounter, sin cookies) -->
+<script>
+document.addEventListener('click',function(e){
+ var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="instagram.com"]');
+ if(!a||!window.goatcounter||!goatcounter.count)return;
+ var kind=a.href.indexOf('wa.me')>-1?'whatsapp':'instagram';
+ var sec=a.closest('section[id],header[id],footer[id]');
+ var where=a.id==='fab'?'boton-flotante':(a.closest('#mlc')?'asistente':(sec?sec.id:'pagina'));
+ var t=(a.textContent||'').trim().replace(/\s+/g,' ').slice(0,40);
+ goatcounter.count({path:'clic-'+kind+'/'+where,title:'Clic '+kind+': '+t+' ('+where+')',event:true});
+},true);
+</script>
+<script data-goatcounter="https://menulisto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
