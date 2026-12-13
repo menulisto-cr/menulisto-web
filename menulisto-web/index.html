@@ -287,7 +287,8 @@ svg.i{width:20px;height:20px;flex:none}
 .cur button{position:relative;z-index:1;height:42px;padding:0 20px;border:0;background:none;color:var(--mut);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;border-radius:99px;transition:color .3s}
 .cur button[aria-pressed=true]{color:#fff}
 .cur i{position:absolute;top:5px;bottom:5px;left:5px;border-radius:99px;background:var(--ink);transition:transform .45s var(--e),width .45s var(--e)}
-.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch;max-width:1080px;margin:0 auto}
+.plan .mo2{margin-top:2px;font-size:15px;color:var(--ink);font-weight:600}.plan.hot .mo2{color:#fff}
 .plan{display:flex;flex-direction:column;padding:32px 26px;border-radius:26px}
 .plan .tag2{align-self:flex-start;font:700 13px "Plus Jakarta Sans",sans-serif;padding:6px 12px;border-radius:99px;background:var(--red);color:#fff;margin-bottom:14px}
 .plan.hot{background:#14110f;color:#f4efe9;border-color:transparent}
@@ -408,7 +409,7 @@ footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;co
  *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
 }
 
-@media(max-width:1180px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr);max-width:520px}}
 @media(max-width:1020px){.links,.nav .bar>.btn{display:none}.burger{display:flex}}
 @media(max-width:960px){
  .hero .in{grid-template-columns:minmax(0,1fr);min-height:0}
@@ -478,7 +479,7 @@ footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;co
 <p class="lead">Una página web profesional con su menú, pedidos por WhatsApp, mapa y horario, en español e inglés. Usted nos manda su información; nosotros hacemos todo lo demás.</p>
 <div class="cta"><a class="btn b-white" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20restaurante." target="_blank" rel="noopener">Quiero mi página<svg class="i"><use href="#ar"/></svg></a><a class="btn b-line" href="#ejemplos">Ver ejemplos</a><a class="btn b-line" href="https://instagram.com/menulisto.cr" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg>Instagram</a></div>
 <div class="trust">
-<span><svg class="i"><use href="#ck"/></svg>Desde ₡88.000</span>
+<span><svg class="i"><use href="#ck"/></svg>Desde ₡30.000 + ₡10.000/mes</span>
 <span><svg class="i"><use href="#ck"/></svg>Lista 48 h después de recibir su info</span>
 <span><svg class="i"><use href="#ck"/></svg>Español + English</span>
 </div>
@@ -629,28 +630,20 @@ footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;co
 </div></section>
 
 <section class="band alt" id="precios"><div class="in">
-<div class="head c rv"><span class="kick">Precios</span><h2>Precios claros</h2><p class="lead">Ordenados del más económico al más completo. Sin contratos. La página es suya para siempre.</p>
+<div class="head c rv"><span class="kick">Precios</span><h2>Precios claros</h2><p class="lead">Un pago inicial y una mensualidad baja. Sin contratos: cancela cuando quiera.</p>
 <div class="cur" id="cur" role="group" aria-label="Moneda"><button type="button" data-c="crc" aria-pressed="true">Colones ₡</button><button type="button" data-c="usd" aria-pressed="false">Dólares $</button><i></i></div></div>
 <div class="plans stagger">
-<div class="card plan"><h3>Básico</h3><p class="mut">Para empezar a vender en línea</p><span class="price"><span class="m" data-crc="88000" data-usd="199">₡88.000</span></span><p class="mut">≈ <span class="m" data-alt data-crc="88000" data-usd="199">$199</span> · pago único</p>
-<ul><li><svg><use href="#ck"/></svg>Página con menú y precios</li><li><svg><use href="#ck"/></svg>Botón de pedidos por WhatsApp</li><li><svg><use href="#ck"/></svg>Mapa, horario y llamada</li><li><svg><use href="#ck"/></svg>Español e inglés</li><li><svg><use href="#ck"/></svg>Código QR para mesas</li></ul>
+<div class="card plan"><h3>Básico</h3><p class="mut">Para empezar a vender en línea</p><span class="price"><span class="m" data-crc="30000" data-usd="60">₡30.000</span></span><p class="mut">pago inicial</p><p class="mo2">+ <span class="m" data-crc="10000" data-usd="20">₡10.000</span> al mes</p><p class="mut">≈ <span class="m" data-alt data-crc="30000" data-usd="60">$60</span> + <span class="m" data-alt data-crc="10000" data-usd="20">$20</span>/mes</p>
+<ul><li><svg><use href="#ck"/></svg>Página con menú y precios</li><li><svg><use href="#ck"/></svg>Botón de pedidos por WhatsApp</li><li><svg><use href="#ck"/></svg>Mapa, horario y llamada</li><li><svg><use href="#ck"/></svg>Español e inglés</li><li><svg><use href="#ck"/></svg>Código QR para mesas</li><li><svg><use href="#ck"/></svg>Cada mes: hosting, respaldos y hasta 4 cambios de menú o precios</li></ul>
 <a class="btn b-ink" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20me%20interesa%20el%20paquete%20B%C3%A1sico%20para%20mi%20restaurante." target="_blank" rel="noopener">Elegir Básico</a></div>
-<div class="card plan hot"><span class="tag2">Recomendado</span><h3>Completo</h3><p class="mut">Para que lo encuentren en Google</p><span class="price"><span class="m" data-crc="155000" data-usd="349">₡155.000</span></span><p class="mut">≈ <span class="m" data-alt data-crc="155000" data-usd="349">$349</span> · pago único</p>
-<ul><li><svg><use href="#ck"/></svg>Todo lo del Básico</li><li><svg><use href="#ck"/></svg>Perfil de Google Maps optimizado</li><li><svg><use href="#ck"/></svg>Enlace de reservas</li><li><svg><use href="#ck"/></svg>Galería de fotos</li><li><svg><use href="#ck"/></svg>Una ronda de cambios de diseño</li></ul>
+<div class="card plan hot"><span class="tag2">Recomendado</span><h3>Completo</h3><p class="mut">Para que lo encuentren en Google</p><span class="price"><span class="m" data-crc="60000" data-usd="120">₡60.000</span></span><p class="mut">pago inicial</p><p class="mo2">+ <span class="m" data-crc="20000" data-usd="40">₡20.000</span> al mes</p><p class="mut">≈ <span class="m" data-alt data-crc="60000" data-usd="120">$120</span> + <span class="m" data-alt data-crc="20000" data-usd="40">$40</span>/mes</p>
+<ul><li><svg><use href="#ck"/></svg>Todo lo del Básico</li><li><svg><use href="#ck"/></svg>Perfil de Google Maps optimizado</li><li><svg><use href="#ck"/></svg>Enlace de reservas</li><li><svg><use href="#ck"/></svg>Galería de fotos</li><li><svg><use href="#ck"/></svg>Una ronda de cambios de diseño</li><li><svg><use href="#ck"/></svg>Cada mes: publicaciones en Google, respuestas a reseñas y un reporte</li></ul>
 <a class="btn b-ink" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20me%20interesa%20el%20paquete%20Completo%20para%20mi%20restaurante." target="_blank" rel="noopener">Elegir Completo</a></div>
-<div class="card plan"><h3>Pro</h3><p class="mut">Para vender más por WhatsApp</p><span class="price"><span class="m" data-crc="265000" data-usd="599">₡265.000</span></span><p class="mut">≈ <span class="m" data-alt data-crc="265000" data-usd="599">$599</span> · pago único</p>
-<ul><li><svg><use href="#ck"/></svg>Todo lo del Completo</li><li><svg><use href="#ck"/></svg>Dominio propio (.com o .cr)</li><li><svg><use href="#ck"/></svg>Carrito: el cliente arma su pedido</li><li><svg><use href="#ck"/></svg>Página de enlaces para Instagram</li></ul>
-<a class="btn b-ink" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20me%20interesa%20el%20paquete%20Pro%20para%20mi%20restaurante." target="_blank" rel="noopener">Elegir Pro</a></div>
-<div class="card plan"><h3>Pro + Instagram</h3><p class="mut">Página y redes, sin preocuparse de nada</p><span class="price"><span class="m" data-crc="265000" data-usd="599">₡265.000</span></span><p class="mut">pago único + <span class="m" data-crc="30000" data-usd="68">₡30.000</span> al mes</p>
-<ul><li><svg><use href="#ck"/></svg>Todo lo del Pro</li><li><svg><use href="#ck"/></svg>Le manejamos el Instagram: 8 publicaciones al mes</li><li><svg><use href="#ck"/></svg>Configuración inicial de Instagram incluida</li><li><svg><use href="#ck"/></svg>Plan Cuidado incluido: hosting, respaldos y cambios de menú</li></ul>
-<a class="btn b-ink" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20me%20interesa%20el%20paquete%20Pro%20%2B%20Instagram%20para%20mi%20restaurante." target="_blank" rel="noopener">Elegir Pro + Instagram</a></div>
+<div class="card plan"><h3>Premium</h3><p class="mut">Página, Google e Instagram</p><span class="price"><span class="m" data-crc="100000" data-usd="200">₡100.000</span></span><p class="mut">pago inicial</p><p class="mo2">+ <span class="m" data-crc="35000" data-usd="70">₡35.000</span> al mes</p><p class="mut">≈ <span class="m" data-alt data-crc="100000" data-usd="200">$200</span> + <span class="m" data-alt data-crc="35000" data-usd="70">$70</span>/mes</p>
+<ul><li><svg><use href="#ck"/></svg>Todo lo del Completo</li><li><svg><use href="#ck"/></svg>Dominio propio (.com o .cr)</li><li><svg><use href="#ck"/></svg>Carrito: el cliente arma su pedido</li><li><svg><use href="#ck"/></svg>Instagram incluido: le manejamos 8 publicaciones al mes</li><li><svg><use href="#ck"/></svg>Configuración inicial de Instagram: foto de perfil, biografía y primeras publicaciones</li></ul>
+<a class="btn b-ink" href="https://wa.me/50661948836?text=Hola%20Men%C3%BAListo%2C%20me%20interesa%20el%20paquete%20Premium%20para%20mi%20restaurante." target="_blank" rel="noopener">Elegir Premium</a></div>
 </div>
-<p class="mut mlab rv">Planes mensuales opcionales, para cualquier paquete:</p>
-<div class="monthly stagger">
-<div class="card mo"><h3>Plan Cuidado</h3><p>Hosting, seguridad, respaldos y hasta 4 cambios de menú o precios al mes.</p><strong><span class="m" data-crc="8500" data-usd="19">₡8.500</span><small> /mes</small></strong></div>
-<div class="card mo"><h3>Plan Crecimiento</h3><p>Todo lo de Cuidado, más publicaciones en Google, respuestas a reseñas y un reporte mensual.</p><strong><span class="m" data-crc="20000" data-usd="45">₡20.000</span><small> /mes</small></strong></div>
-<div class="card mo"><h3>Instagram administrado</h3><p>Para cualquier paquete: 8 publicaciones al mes. Incluye la configuración inicial sin costo extra: foto de perfil, biografía y primeras publicaciones.</p><strong><span class="m" data-crc="26000" data-usd="59">₡26.000</span><small> /mes</small></strong></div>
-</div>
+<p class="mut mlab rv">Todos los paquetes incluyen hosting, seguridad y cambios de menú por WhatsApp. El pago inicial se paga 50% al empezar y 50% al publicar; la mensualidad empieza cuando la página está en línea.</p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -658,7 +651,7 @@ footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;co
 <div class="cmpw rv"><table class="cmp">
 <thead><tr><th></th><th>MenúListo</th><th>Agencia típica</th></tr></thead>
 <tbody>
-<tr><td>Precio de la página</td><td>Desde ₡88.000</td><td>₡350.000 o más</td></tr>
+<tr><td>Precio de la página</td><td>Desde ₡30.000 + ₡10.000 al mes</td><td>₡350.000 o más</td></tr>
 <tr><td>Tiempo de entrega</td><td>48 horas (desde que tenemos su información)</td><td>2 a 4 semanas</td></tr>
 <tr><td>Especialidad</td><td>Solo restaurantes</td><td>Cualquier tipo de negocio</td></tr>
 <tr><td>Cambios de menú</td><td>Por WhatsApp, el mismo día</td><td>Según el contrato</td></tr>
@@ -672,9 +665,9 @@ footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;co
 <details name="faq"><summary>¿Qué tengo que mandarles?</summary><p>Menú con precios, de 5 a 10 fotos, horario, dirección o link de Google Maps, el WhatsApp para pedidos y el nombre del negocio. Si tiene logo, colores o redes sociales, también. <a href="#necesito">Ver la lista</a>.</p></details>
 <details name="faq"><summary>¿Cuándo empiezan a contar las 48 horas?</summary><p>Desde que recibimos toda la información obligatoria y, en trabajos pagados, el 50% de adelanto por SINPE Móvil. Si falta algo, le avisamos de inmediato para no perder tiempo.</p></details>
 <details name="faq"><summary>¿Tengo que saber de computadoras?</summary><p>No. Usted nos manda el menú y unas fotos por WhatsApp. Nosotros hacemos todo y le enviamos el enlace listo para revisar.</p></details>
-<details name="faq"><summary>¿Qué pasa si cambian mis precios?</summary><p>Con el Plan Cuidado nos escribe por WhatsApp y lo cambiamos el mismo día. Sin plan, cada cambio se cobra aparte.</p></details>
-<details name="faq"><summary>¿Ustedes manejan nuestro Instagram?</summary><p>Sí. Se puede agregar a cualquier paquete por ₡26.000 al mes (≈ $59): 8 publicaciones al mes, con la configuración inicial (foto de perfil, biografía y primeras publicaciones) incluida. O tome el paquete Pro + Instagram: ₡265.000 pago único + ₡30.000 al mes, que también incluye el plan Cuidado.</p></details>
-<details name="faq"><summary>¿Cómo se paga?</summary><p>50% para empezar y 50% cuando la página está en línea. Aceptamos SINPE Móvil y transferencia.</p></details>
+<details name="faq"><summary>¿Qué pasa si cambian mis precios?</summary><p>Nos escribe por WhatsApp y lo cambiamos el mismo día. Todos los paquetes incluyen hasta 4 cambios de menú o precios al mes.</p></details>
+<details name="faq"><summary>¿Ustedes manejan nuestro Instagram?</summary><p>Sí, en el paquete Premium: ₡100.000 inicial + ₡35.000 al mes (≈ $200 + $70/mes). Incluye 8 publicaciones al mes y la configuración inicial (foto de perfil, biografía y primeras publicaciones).</p></details>
+<details name="faq"><summary>¿Cómo se paga?</summary><p>El pago inicial: 50% para empezar y 50% cuando la página está en línea. La mensualidad empieza a partir de ahí. Aceptamos SINPE Móvil y transferencia.</p></details>
 <details name="faq"><summary>¿La página es mía?</summary><p>Sí. Si algún día quiere irse, le entregamos todos los archivos sin costo.</p></details>
 </div>
 </div></section>
@@ -853,9 +846,9 @@ if(motion&&'IntersectionObserver' in window){
 const WA='https://wa.me/50661948836?text=';
 const motion=matchMedia('(prefers-reduced-motion: no-preference)').matches;
 const A={
- precio:['¿Cuánto cuesta?','Tenemos 4 paquetes, del más económico al más completo:\n• Básico: ₡88.000 pago único (≈ $199)\n• Completo: ₡155.000 pago único (≈ $349)\n• Pro: ₡265.000 pago único (≈ $599)\n• Pro + Instagram: ₡265.000 pago único + ₡30.000 al mes (incluye manejo de Instagram y plan Cuidado)\n\nOpcional con cualquier paquete: plan Cuidado ₡8.500 al mes, Crecimiento ₡20.000 al mes o Instagram ₡26.000 al mes.'],
- instagram:['¿Manejan Instagram?','Sí. Se puede agregar a cualquier paquete por ₡26.000 al mes (≈ $59), o tomar el paquete Pro + Instagram: ₡265.000 pago único + ₡30.000 al mes, que además incluye el plan Cuidado.\n• 8 publicaciones al mes\n• Configuración inicial incluida: foto de perfil, biografía y primeras publicaciones'],
- incluye:['¿Qué incluye?','Todos incluyen: página bilingüe (español e inglés), menú completo con precios, botón para pedir por WhatsApp, mapa, horario y código QR para las mesas.\n\nCompleto suma perfil de Google, reservas, galería de fotos y una ronda de cambios. Pro suma dominio propio y carrito de pedidos por WhatsApp. Pro + Instagram suma el manejo de su Instagram y el plan Cuidado.'],
+ precio:['¿Cuánto cuesta?','Tenemos 3 paquetes, cada uno con un pago inicial y una mensualidad:\n• Básico: ₡30.000 inicial + ₡10.000 al mes (≈ $60 + $20)\n• Completo: ₡60.000 inicial + ₡20.000 al mes (≈ $120 + $40)\n• Premium: ₡100.000 inicial + ₡35.000 al mes (≈ $200 + $70), con Instagram incluido\n\nTodos incluyen hosting y cambios de menú por WhatsApp. Sin contratos.'],
+ instagram:['¿Manejan Instagram?','Sí, viene incluido en el paquete Premium: ₡100.000 inicial + ₡35.000 al mes (≈ $200 + $70).\n• 8 publicaciones al mes\n• Configuración inicial incluida: foto de perfil, biografía y primeras publicaciones'],
+ incluye:['¿Qué incluye?','Todos incluyen: página bilingüe (español e inglés), menú completo con precios, botón para pedir por WhatsApp, mapa, horario, código QR para las mesas, hosting y cambios de menú cada mes.\n\nCompleto suma perfil de Google, reservas, galería de fotos, una ronda de cambios y, cada mes, publicaciones en Google y respuestas a reseñas. Premium suma dominio propio, carrito de pedidos por WhatsApp y el manejo de su Instagram.'],
  tiempo:['¿Cuánto tarda?','Su página queda lista 48 horas después de recibir TODA su información (menú con precios, fotos, horario, dirección, WhatsApp y nombre del negocio) y, en trabajos pagados, el 50% de adelanto por SINPE Móvil. Le enviamos el enlace para que la revise y pida cambios.'],
  necesito:['¿Qué les tengo que mandar?','Por WhatsApp nos manda:\n• Menú con precios\n• 5 a 10 fotos de platos y del local\n• Horario\n• Dirección o link de Google Maps\n• WhatsApp para pedidos\n• Nombre del negocio\n\nSi tiene: logo, colores y redes sociales.\n\nLas 48 horas empiezan cuando recibimos todo lo obligatorio (y el adelanto, en trabajos pagados).'],
  ejemplos:['Ver ejemplos','Aquí puede ver 3 páginas de ejemplo (restaurantes ficticios):'],
